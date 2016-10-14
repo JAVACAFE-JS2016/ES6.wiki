@@ -97,3 +97,6 @@ arrow function은 normal function가 3가지 차이점이 있다. 1. Arrow funct
     
     > () => {} instanceof Function
     true
+
+
+원문 : http://www.2ality.com/2012/04/arrow-functions.html
